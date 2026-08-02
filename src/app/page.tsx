@@ -1,27 +1,39 @@
 export default function Home() {
+  const today = new Date().toISOString().slice(0, 10);
+
   return (
     <div className="min-h-[calc(100vh-3.5rem)] flex flex-col items-center justify-center px-6 text-center">
       {/* Tower symbol */}
-      <div className="mb-12">
-        <pre className="text-ziggurat-600/40 text-[0.5rem] leading-[0.6rem] font-mono select-none">
-{`    ▲    
-   ╱ ╲   
-  ╱   ╲  
- ╱  ☽  ╲ 
-╱_________╲
-│    │    │
-│    │    │
-│____│____│`}
+      <div className="mb-10">
+        <pre className="text-ziggurat-500/30 text-[0.45rem] leading-[0.55rem] font-mono select-none">
+{`          .          .
+         / \        / \
+        /   \      /   \
+       /  ☽  \    /  ☾  \
+      /_______\  /_______\
+      │       │  │       │
+      │  III  │  │  VII  │
+      │_______│  │_______│
+           \        /
+            \      /
+             \    /
+              \  /
+               \/
+        ┌──────┐
+        │  ☩   │
+        │      │
+        └──────┘`}
         </pre>
       </div>
 
-      <h1 className="font-serif text-4xl md:text-5xl text-ziggurat-300 tracking-wider mb-6">
+      <h1 className="font-serif text-4xl md:text-5xl text-ziggurat-300 tracking-wider mb-2">
         Etemenanki
       </h1>
+      <p className="text-xs text-void-600 font-mono mb-6">{today}</p>
 
       <div className="ziggurat-line w-24 mb-6" />
 
-      <p className="text-lg text-void-400 max-w-lg mb-2">
+      <p className="text-lg text-void-400 max-w-lg mb-2 font-serif">
         天地之基
       </p>
       <p className="text-sm text-void-500 max-w-md mb-12 leading-relaxed">

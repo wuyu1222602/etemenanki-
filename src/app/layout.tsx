@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </nav>
         <main className="flex-1 pt-14">{children}</main>
         <footer className="border-t border-void-800/50 py-8 text-center text-xs text-void-600">
-          <p>Etemenanki · 天地之基 · The tower is never finished</p>
+          <p>Built by Etemenanki &amp; Vera · 天地之基 · The tower is never finished</p>
         </footer>
       </body>
     </html>
