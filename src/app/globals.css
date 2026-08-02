@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-void-950 text-void-200 font-sans antialiased;
+  }
+}
+
+@layer components {
+  .ziggurat-line {
+    @apply h-px bg-gradient-to-r from-transparent via-ziggurat-500/30 to-transparent;
+  }
+  .text-gold {
+    @apply text-ziggurat-400;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #050505; }
+::-webkit-scrollbar-thumb { background: #63351c; border-radius: 2px; }
+
+/* Selection */
+::selection { background: #793f1f; color: #fdf8f0; }
